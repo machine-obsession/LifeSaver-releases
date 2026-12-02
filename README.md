@@ -1,6 +1,6 @@
 # LifeSaver
 
-[English](#english) · [中文](#中文) · [日本語](#日本語)
+[English](#english) · [中文](#中文) · [日本語](#日本語) · [使用说明（中文） / User guide (Chinese)](USER_GUIDE.md) · [Support](#support)
 
 ## English
 
@@ -12,7 +12,7 @@ It's mainly for games that public save databases don't cover well: visual novels
 
 What it does:
 
-- Add games by dragging a game folder into the window, scanning a folder, or importing your Steam library. It recognizes RPG Maker (2000 to MZ), Ren'Py, Wolf RPG, KiriKiri, NW.js, Unity, Unreal, GameMaker, Godot and HSP.
+- Add games by dragging a game folder into the window, scanning a folder, or importing your Steam library. It recognizes RPG Maker (2000 to MZ), Ren'Py, Wolf RPG, KiriKiri, Unity, Unreal, GameMaker, Godot and HSP.
 - Backs up when you quit a game you launched from LifeSaver. You can also set a hotkey to back up while you're still playing.
 - Restores any earlier backup. Before restoring, it backs up what's on disk first, so a wrong click can be undone. If you go back and keep playing, the new progress becomes a separate branch and the old one stays.
 - Each game in the list is marked with a color that tells you how it knows where the saves are. If it can't find the saves, it stops backing that game up and tells you, instead of showing it as backed up.
@@ -32,7 +32,7 @@ LifeSaver 是一个免费的 Windows 游戏存档备份工具。从 LifeSaver �
 
 **现状：** 小范围内测中，还没开放公开下载。开放以后，安装包会放在本仓库的 [Releases](https://github.com/machine-obsession/LifeSaver-releases/releases) 里，软件的自动更新也从这里取。
 
-- 加游戏：把游戏文件夹拖进窗口、扫描一个文件夹，或者导入 Steam 库。能自动认出 RPG Maker（2000 到 MZ）、Ren'Py、Wolf RPG、吉里吉里、NW.js、Unity、Unreal、GameMaker、Godot、HSP。
+- 加游戏：把游戏文件夹拖进窗口、扫描一个文件夹，或者导入 Steam 库。能自动认出 RPG Maker（2000 到 MZ）、Ren'Py、Wolf RPG、吉里吉里、Unity、Unreal、GameMaker、Godot、HSP。
 - 从 LifeSaver 启动的游戏，退出时自动备份；也可以设一个快捷键，游戏开着时随手备一份。
 - 以前的每次备份都能还原。还原前会先把盘上现在的存档备一份，点错了能退回。从旧存档接着玩，新进度会另开一支，原来那支还在。
 - 列表里每个游戏都用颜色标出它是怎么找到存档的。找不到存档的游戏会停止备份并告诉你，不会显示成已备份。
@@ -52,7 +52,7 @@ LifeSaver は Windows 用の無料のセーブデータ自動バックアップ�
 
 **現在の状況：** 少人数でテスト中で、一般向けのダウンロードはまだありません。公開したら、このリポジトリの [Releases](https://github.com/machine-obsession/LifeSaver-releases/releases) にインストーラーを置きます。アプリの自動更新もここを参照します。
 
-- ゲームの追加：フォルダーをウィンドウにドラッグする、フォルダーをまとめてスキャンする、Steam ライブラリから取り込む、のいずれかでできます。RPGツクール（2000～MZ）、Ren'Py、WOLF RPGエディター、吉里吉里、NW.js、Unity、Unreal Engine、GameMaker、Godot、HSP を自動で判別します。
+- ゲームの追加：フォルダーをウィンドウにドラッグする、フォルダーをまとめてスキャンする、Steam ライブラリから取り込む、のいずれかでできます。RPGツクール（2000～MZ）、Ren'Py、WOLF RPGエディター、吉里吉里、Unity、Unreal Engine、GameMaker、Godot、HSP を自動で判別します。
 - LifeSaver から起動したゲームは終了時に自動でバックアップします。ホットキーを設定すれば、遊んでいる途中でもバックアップできます。
 - 過去のどのバックアップも復元できます。復元の前に今のセーブを自動でバックアップするので、間違えても戻せます。古いセーブから続けて遊ぶと新しい分岐になり、元の分岐も残ります。
 - 一覧の各ゲームには、セーブの場所をどう判断したかを示す色が付きます。セーブが見つからないゲームはバックアップを止めてそのことを知らせ、バックアップ済みとは表示しません。
@@ -63,3 +63,11 @@ LifeSaver は Windows 用の無料のセーブデータ自動バックアップ�
 **料金：** 無料です。月額課金も広告もなく、有料の機能もありません。投げ銭は [Ko-fi](https://ko-fi.com/machineobsession) か [爱发电](https://afdian.com/a/machineobsession)（WeChat Pay・Alipay）からどうぞ。どちらのページも、ふだん使っている Machine Obsession という名前になっています。投げ銭で機能が増えることはなく、誰でも同じものを使えます。
 
 ソースコードは非公開のリポジトリにあります。このリポジトリにはリリースだけを置いています。
+
+## Support
+
+**English:** LifeSaver is free. If you'd like to support it, you can leave a tip on [Ko-fi](https://ko-fi.com/machineobsession) or [Afdian 爱发电](https://afdian.com/a/machineobsession) (WeChat Pay / Alipay). Tips don't unlock anything; the app is the same for everyone.
+
+**中文：** LifeSaver 免费使用。想支持作者的话，可以去[爱发电](https://afdian.com/a/machineobsession)（微信 / 支付宝）或 [Ko-fi](https://ko-fi.com/machineobsession) 打赏。打赏不解锁任何功能，软件对所有人都一样。
+
+**日本語：** LifeSaver は無料です。応援していただける場合は、[Ko-fi](https://ko-fi.com/machineobsession) か [爱发电](https://afdian.com/a/machineobsession)（WeChat Pay・Alipay）から投げ銭できます。投げ銭で機能が増えることはなく、誰でも同じものを使えます。
