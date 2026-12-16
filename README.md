@@ -8,7 +8,7 @@ Backs up your saves when you quit. Restore any backup later.<br>
 玩完自动备份，还可以回到之前备份过的地方<br>
 遊び終えたら自動でバックアップ。バックアップしたどの時点にも戻れます
 
-**[Download](https://github.com/machine-obsession/LifeSaver-releases/releases/latest)** · [English](#english) · [中文](#中文) · [日本語](#日本語) · [Support](#support)
+**[Download](https://github.com/machine-obsession/LifeSaver-releases/releases/latest)** · [lifesavergg.com](https://lifesavergg.com) · [English](#english) · [中文](#中文) · [日本語](#日本語) · [Support](#support)
 
 **User guide:** [English](USER_GUIDE.en.md) · [中文](USER_GUIDE.md) · [日本語](USER_GUIDE.ja.md)
 
